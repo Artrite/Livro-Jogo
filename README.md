@@ -1,6 +1,6 @@
 # Livro-Jogo
 
- #🏎️ Corrida Final
+ ##🏎️ Corrida Final
 
 Jogo simples em C++ baseado em escolhas durante a última volta de uma corrida. Cada decisão afeta o tempo final, então escolher bem faz diferença.
 
