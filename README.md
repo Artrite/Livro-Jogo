@@ -1,14 +1,14 @@
 # Livro-Jogo
 
- 🏎️ Corrida Final
+ #🏎️ Corrida Final
 
 Jogo simples em C++ baseado em escolhas durante a última volta de uma corrida. Cada decisão afeta o tempo final, então escolher bem faz diferença.
 
- 💡 Como funciona
+ ## 💡 Como funciona
 
 O jogo apresenta várias situações na pista (curvas, retas, ultrapassagens, etc) e você escolhe o que fazer. Cada opção adiciona um tempo de erro, e no final isso define se você vence ou perde.
 
-⚙️ Funcionalidades
+## ⚙️ Funcionalidades
 
 🧠 Sistema de decisões com múltiplas escolhas
 🎲 Ordem aleatória das opções em cada rodada (randomização)
@@ -16,7 +16,7 @@ O jogo apresenta várias situações na pista (curvas, retas, ultrapassagens, et
 💬 Feedback personalizado para cada decisão tomada
 📊 Cálculo de desempenho final com diferentes finais possíveis
 
-⚙️ Pra rodar
+## ⚙️ Pra rodar
 
 No terminal:
 
@@ -25,7 +25,8 @@ g++ livrojogo.cpp -o livrojogo
 livrojogo.exe
 ```
 
-🎯 Observação
+## 🎯 Observação
 
 As opções são embaralhadas a cada rodada, então o jogo nunca fica exatamente igual.
+
 
