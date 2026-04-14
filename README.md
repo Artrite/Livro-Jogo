@@ -11,11 +11,11 @@ Cada opção adiciona um tempo de erro, e no final isso define se você vence ou
 
 ## ⚙️ Funcionalidades
 
-- 🧠 Sistema de decisões com múltiplas escolhas  
-- 🎲 Ordem aleatória das opções  
-- ⏱️ Sistema de penalidade de tempo  
-- 💬 Feedback personalizado  
-- 📊 Cálculo de desempenho final
+- 🧠 Sistema de decisões com múltiplas escolhas; 
+- 🎲 Ordem aleatória das opções;  
+- ⏱️ Sistema de penalidade de tempo;  
+- 💬 Feedback personalizado;  
+- 📊 Cálculo de desempenho final.
 
 ## ⚙️ Pra rodar
 
